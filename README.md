@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE:03/12/2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -65,6 +65,10 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
    Review the model from the front, side, and isometric views, then save the completed design.
  <img width="569" height="270" alt="image" src="https://github.com/user-attachments/assets/3e443b79-387c-4c0b-8ed4-738d60121e4b" />
 
+## SKETCHES :
+
+<img width="768" height="511" alt="Screenshot 2026-12-07 181115" src="https://github.com/user-attachments/assets/dd04e6cd-481c-495a-8ae3-ea532801e405" />
+
 ## INPUT: 
 
 #### LINKAGE
@@ -83,6 +87,9 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+
+<img width="805" height="568" alt="Screenshot 2026-12-09 184355" src="https://github.com/user-attachments/assets/eafa25c0-8127-461e-b33d-d0063cd499e7" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
